@@ -9,7 +9,3 @@ An automated, collaborative multi-agent system designed to conduct deep research
 * **Iterative Refinement:** Automatic self-correction and cross-checking for high accuracy.
 * **Modular Design:** Easy to plug in new LLMs, vector databases, or tools.
 
-
-## 📄 License
-
-Distributed under the MIT License. See `LICENSE` for more information.
